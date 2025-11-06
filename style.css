@@ -1,0 +1,100 @@
+/* Style général de la page */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: rgb(244, 244, 244);
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(11, 109, 255);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 1rem;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto; /* Centre la page */
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: rgb(0, 90, 156); 
+    border-bottom: 2px solid rgb(244, 244, 244);
+    padding-bottom: 5px;
+}
+
+/* --- Styles de la Galerie --- */
+.galerie-miniatures {
+    margin-top: 10px;
+    display: flex; /* Aligne les miniatures horizontalement */
+    gap: 10px; /* Ajoute de l'espace entre les miniatures */
+}
+
+figure {
+    margin: 0px;
+    padding: 0px;
+}
+
+.miniature {
+    width: 200px;
+    height: 200px;
+    object-fit: cover; /* S'assure que l'image remplit la case sans se déformer */
+    border: 2px solid rgb(221, 221, 221);
+    border-radius: 5px;
+    transition: border-color 0.3s; 
+}
+
+.miniature:hover {
+    border-color: rgb(0, 90, 156);
+}
+
+/* --- Styles du Quiz --- */
+.question {
+    margin-bottom: 15px;
+    background-color: rgb(249, 249, 249);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.question p {
+    font-weight: bold;
+}
+
+label {
+    display: block; /* Met chaque réponse sur sa propre ligne */
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+#quiz-submit {
+    background-color: rgb(0, 90, 156);
+    color: rgb(255, 255, 255);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#quiz-submit:hover {
+    background-color: rgb(0, 61, 107);
+}
+
+#quiz-resultats {
+    margin-top: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+}

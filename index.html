@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter</title>
+ 
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>L'histoire de Harry Potter</h1>
+    </header>
+
+    <main>
+        <section class="description">
+            <p>
+                Harry Potter est le personnage principal de la célèbre série de J.K. Rowling. Il découvre à l'âge de onze ans qu'il est un sorcier. Il rejoint l'école de sorcellerie Poudlard, où il se lie d'amitié avec Ron Weasley et Hermione Granger. Ensemble, ils vivent de nombreuses aventures et luttent contre le mage noir, Voldemort, qui a tué les parents de Harry alors qu'il n'était qu'un bébé. Harry est célèbre pour sa cicatrice en forme d'éclair sur le front.
+            </p>
+        </section>
+        <section class="galerie">
+            <h2>Galerie</h2>
+            <div class="galerie-miniatures">
+                <figure>
+                    <img class="miniature" src="image1.jpg" alt="Image de Harry">
+                    <figcaption>Harry Potter</figcaption>
+                </figure>
+                <figure>
+                    <img class="miniature" src="image2.jpg" alt="Image des parents de Harry">
+                    <figcaption>Parents de Harry</figcaption>
+                </figure>
+                <figure>
+                    <img class="miniature" src="image3.jpg" alt="Image de Voldemort">
+                    <figcaption>Voldemort</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="quiz">
+            <h2>Quiz Rapide</h2>
+            
+            <div class="question">
+                <p>1. Quel est la forme de la cicatrice de Harry Potter ?</p>
+                <label><input type="radio" name="q1" value="lune"> Une lune</label>
+                <label><input type="radio" name="q1" value="eclair"> Un éclair</label>
+                <label><input type="radio" name="q1" value="tete"> Une tête de mort</label>
+            </div>
+            
+            <div class="question">
+                <p>2. Qui a tué les parents de Harry Potter ?</p>
+                <label><input type="radio" name="q2" value="voldemort"> Voldemort</label>
+                <label><input type="radio" name="q2" value="hermione"> Hermione Granger</label>
+                <label><input type="radio" name="q2" value="harry"> Harry Potter</label>
+            </div>
+            
+            <button id="quiz-submit">Voir mon score</button>
+            
+            <div id="quiz-resultats"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
